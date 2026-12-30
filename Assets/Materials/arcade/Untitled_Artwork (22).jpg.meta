@@ -37,8 +37,8 @@ TextureImporter:
     filterMode: 1
     aniso: 1
     mipBias: 0
-    wrapU: 3
-    wrapV: 0
+    wrapU: 2
+    wrapV: 2
     wrapW: 2
   nPOTScale: 0
   lightmap: 0
